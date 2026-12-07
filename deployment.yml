@@ -1,0 +1,26 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: python-app
+  labels:
+    name: python-app
+    author_by: sai
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      name: python-app
+      author_by: sai
+
+  template:
+    metadata:
+      labels:
+        name: python-app
+        author_by: sai
+    spec:
+      containers:
+      - name: python-app
+        image: sairam600582/my-app:v1.0
+        ports:
+        - containerPort: 5000
