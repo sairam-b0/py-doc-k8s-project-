@@ -23,6 +23,6 @@ spec:
       containers:
       - name: python-app
         image: sairam600582/my-app:latest
-        imagePullpolicy: Always
+        # imagePullpolicy: Always
         ports:
           - containerPort: 5000
