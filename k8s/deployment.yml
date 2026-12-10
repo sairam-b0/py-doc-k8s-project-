@@ -3,7 +3,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: python-app
-  Namespace: flask-app
+  namespace: flask-app
   labels:
     name: python-app
     author_by: sai
