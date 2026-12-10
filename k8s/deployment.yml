@@ -3,6 +3,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: python-app
+  Namespace: flask-app
   labels:
     name: python-app
     author_by: sai
@@ -24,3 +25,4 @@ spec:
         image: sairam600582/my-app:v1.0
         ports:
         - containerPort: 5000
+        imagePullpolicy: always
